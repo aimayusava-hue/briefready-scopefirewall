@@ -502,7 +502,7 @@ export default function App() {
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3.5 sm:px-6">
           <div className="flex items-center gap-3">
             <img
-              src="/frontend/public/logo.png"
+              src="/logo.png"
               alt="BriefReady Logo"
               className="h-10 w-10 shrink-0 rounded-xl object-cover ring-1 ring-white/20 shadow-md"
             />
