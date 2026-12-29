@@ -23,8 +23,9 @@ import {
   Zap,
 } from "lucide-react";
 
-const API_BASE =
-  import.meta.env.VITE_API_URL || "https://briefready-api-6j8c.onrender.com";
+const API_BASE = (
+  import.meta.env.VITE_API_URL || "https://briefready-api-6j8c.onrender.com"
+).replace(/\/+$/, "");
 
 const SAMPLE_BRIEFS = [
   {
