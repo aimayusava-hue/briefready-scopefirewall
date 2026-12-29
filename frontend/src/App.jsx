@@ -497,13 +497,15 @@ export default function App() {
 
   return (
     <div className="relative min-h-screen overflow-x-hidden bg-transparent text-slate-900 selection:bg-indigo-100 selection:text-indigo-900">
-      {/* Sleek Obsidian Glass Header (Harmonizes with all 4 gradient colors) */}
+      {/* Sleek Obsidian Glass Header */}
       <header className="sticky top-0 z-20 border-b border-white/15 bg-slate-950/85 backdrop-blur-xl text-white shadow-lg shadow-slate-950/20">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-4 py-3.5 sm:px-6">
           <div className="flex items-center gap-3">
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-white/10 text-white ring-1 ring-white/20 shadow-inner">
-              <ShieldCheck className="h-5 w-5 text-emerald-400" />
-            </div>
+            <img
+              src="/frontend/public/logo.png"
+              alt="BriefReady Logo"
+              className="h-10 w-10 shrink-0 rounded-xl object-cover ring-1 ring-white/20 shadow-md"
+            />
             <div>
               <div className="flex items-center gap-2">
                 <h1 className="text-lg font-extrabold tracking-tight text-white">
